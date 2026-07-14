@@ -57,7 +57,7 @@ TODO_PASSWORD=12345 go run main.go
 
 ## Другое
 Главная страница: http://localhost:7540/
-Страница входа: http://localhost:7540/login.html
+
 
 
 С уважением, ваш sofzeke(ilyaivanenko)
