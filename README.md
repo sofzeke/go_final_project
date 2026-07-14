@@ -50,11 +50,14 @@ cd go_final_project
 go mod tidy
 go run main.go
 
+Пароля нет. Чтобы запустить с паролем 
+TODO_PASSWORD=12345 go run main.go
+
 
 
 ## Другое
 Главная страница: http://localhost:7540/
-
+Страница входа: http://localhost:7540/login.html
 
 
 С уважением, ваш sofzeke(ilyaivanenko)
