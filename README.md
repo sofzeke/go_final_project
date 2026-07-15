@@ -60,4 +60,4 @@ TODO_PASSWORD=12345678 go run main.go
 Страница входа: http://localhost:7540/login.html
 
 
-С уважением, ваш sofzeke(ilyaivanenko)
+С уважением, ваш sofzeke(ilyaivanenko). Тороплюсь со сдачей из-за служебной необходимости перехода на интенсив до Kubernetes от Слёрм) Доброй ночи!
